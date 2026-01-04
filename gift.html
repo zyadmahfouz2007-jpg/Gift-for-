@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>🎁 حاجه بسيطه يا بتنجانتي </title>
+<style
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #1d2671, #c33764);
+        font-family: Arial, sans-serif;
+    }
+    .gift {
+        font-size: 120px;
+        cursor: pointer;
+        transition: transform 0.3s;
+    }
+    .gift:hover {
+        transform: scale(1.1);
+    }
+    .eggplant {
+        display: none;
+        font-size: 140px;
+        animation: pop 0.6s ease-out;
+    }
+    @keyframes pop {
+        0% { transform: scale(0); }
+        100% { transform: scale(1); }
+    }
+</style>
+</head>
+<body>
+
+<div class="gift" id="gift">🎁</div>
+<div class="eggplant" id="eggplant">🍆😄</div>
+
+<script>
+    document.getElementById("gift").onclick = function () {
+        this.style.display = "none";
+        document.getElementById("eggplant").style.display = "block";
+    }
+</script>
+
+</body>
+</html>
